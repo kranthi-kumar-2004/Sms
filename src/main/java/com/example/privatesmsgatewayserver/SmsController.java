@@ -15,7 +15,7 @@ public class SmsController {
     public SmsController(SmsWebSocketHandler webSocketHandler) {
         this.webSocketHandler = webSocketHandler;
     }
-    @GetMapping("/test");
+    @GetMapping("/test")
     public String test(){
         return "good";
     }
