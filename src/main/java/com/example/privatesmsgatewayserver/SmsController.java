@@ -15,7 +15,10 @@ public class SmsController {
     public SmsController(SmsWebSocketHandler webSocketHandler) {
         this.webSocketHandler = webSocketHandler;
     }
-
+    @GetMapping("/test");
+    public String test(){
+        return "good";
+    }
     @PostMapping("/send")
     public String sendSms(
             @RequestHeader(value = "X-API-KEY", required = false) String receivedKey,
